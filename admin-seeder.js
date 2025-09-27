@@ -10,10 +10,11 @@ const seedData = async () => {
         await adminCredential.deleteMany({})
         await adminDetails.deleteMany({})
 
-        await adminCredential.create({
-            loginid: 170105,
-            password: "Ujjval@2005"
+       await adminCredential.create({
+        loginid: process.env.loginid,
+        password: process.env.password
         });
+
 
         const adminDetail = {
             employeeId: "123456",
